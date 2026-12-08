@@ -17,6 +17,12 @@ Your agent can build the site. Then in seconds, give it somewhere to ship.
 - **Docs:** [novence.ai/mcp](https://novence.ai/mcp)
 - **Privacy:** [novence.ai/privacy](https://novence.ai/privacy)
 
+## Configuration
+
+| Name | Required | Description |
+| --- | --- | --- |
+| `NOVENCE_API_KEY` | No | Leave unset to start. Call `bootstrap(email)`; the session adopts the `nv_` key. Set this only for later sessions. |
+
 This repository is the **Claude Code plugin / install package** ([Novence-ai/mcp](https://github.com/Novence-ai/mcp)). The MCP server itself is hosted; there is nothing to run locally.
 
 The `Dockerfile` and `catalog/` stdio adapter are **only** for MCP directories (Glama). They answer `tools/list` with public tool schemas. They do not contain the hosting API. End users should use `https://api.novence.ai/mcp`.
